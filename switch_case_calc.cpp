@@ -4,11 +4,11 @@ int main() {
     char op;
     double num1, num2;
 
-    // Prompt user for an operator
+    //  user input for an operator
     printf("Enter an operator (+, -, *, /): ");
     scanf(" %c", &op); // Note the space before %c to consume any leftover newline characters
 
-    // Prompt user for two numbers
+    // user input for two numbers
     printf("Enter two numbers: ");
     scanf("%lf %lf", &num1, &num2);
 
@@ -34,7 +34,7 @@ int main() {
             }
             break;
 
-        // If the operator doesn't match any case constant (+, -, *, /)
+        // If invalid operator or invalid input (+, -, *, /)
         default:
             printf("Error! Invalid operator entered.\n");
     }
