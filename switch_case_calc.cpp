@@ -34,7 +34,7 @@ int main() {
             }
             break;
 
-        // If invalid operator or invalid input (+, -, *, /)
+        // If invalid operator or invalid input 
         default:
             printf("Error! Invalid operator entered.\n");
     }
